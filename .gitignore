@@ -1,0 +1,14 @@
+git branch -> didani branch-ho
+git branch azim -> crating azim branch
+git checkout azim -> switching to azim branch
+git switch azim -> switching to azim branch
+git checkout -b azim -> creating and switching to azim branch
+git switch -c azim -> creating and switching to azim branch
+git merge azim -> merging azim branch to current branch
+git push -u origin namibranch
+git push -> baroin change giriftani az origin hamun branch
+git pull origin nomibranch -> baroi change giriftani az origin degari
+
+type of branches:
+local branch -> dar git
+origin branch -> dar github
